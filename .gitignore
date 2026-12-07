@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+students.csv
+students_report.pdf
+.DS_Store
